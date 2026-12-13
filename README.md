@@ -2,6 +2,8 @@
 
 Simulador modular de civilizações míticas, personagens históricos e julgamento divino.
 
+![Universo Mitológico em funcionamento](assets/universo-inicial.png.webp)
+
 ## Instalação
 
 ```bash
